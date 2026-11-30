@@ -24,6 +24,10 @@ MODULES = [
      "https://github.com/lavanya-kovi/cv-week-3-image-blur-fourier"),
     ("Module 4", "Human boundary segmentation in RGB and thermal images, compared with SAM2",
      "https://github.com/lavanya-kovi/CV-assignment-module-4"),
+    ("Module 6", "Optical flow, motion tracking and 4-view structure from motion",
+     "https://github.com/lavanya-kovi/M6_cv_assignments"),
+    ("Module 7", "Measuring with stereo: object size (calibrated stereo) and room dimensions from video",
+     "https://github.com/lavanya-kovi/M7_cv_assignments"),
 ]
 for title, topic, repo in MODULES:
     st.write(f"**{title}** — {topic} · [source code]({repo})")
