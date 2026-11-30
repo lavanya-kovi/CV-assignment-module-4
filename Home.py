@@ -6,7 +6,8 @@ HOW TO RUN LOCALLY
     streamlit run Home.py
 
 Every file in pages/ becomes one entry in the sidebar, so each module's
-assignment is reachable from this single website.
+assignment is reachable from this single website. Modules 6 and 7 are pulled
+in from their own repositories at build time (see render.yaml).
 """
 
 import streamlit as st
